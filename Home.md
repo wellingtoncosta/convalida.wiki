@@ -16,7 +16,7 @@ __Robert C. Martin__ wrote in "Clean Code: A Handbook of Agile Software Craftsma
 
 Using __Java annotations__, developers can define which the validation rule will be applied to the fields, and let Convalida generates the fields validation code at __compile time__.
 
-## Current supported validation
+## Current supported validations
 
 * __Required Fields__
 * __E-mail Fields__
