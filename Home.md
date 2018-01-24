@@ -26,5 +26,47 @@ Using __Java annotations__, developers can define which the validation rule will
 * __Password Fields__
 * __Confirm Password Fields__
 
+## Code sample
 
+Is your Android field validation code __easy to write, read, and maintain__?
+
+Look at that:
+
+```java
+public class SampleActivity extends Activity {
+
+    @NotEmptyValidation(R.string.field_required)
+    TextInputLayout nameLayout;
+
+    @OnlyNumberValidation(R.string.only_numbers)
+    TextInputLayout ageLayout;
+
+    @EmailValidation(R.string.invalid_email)
+    TextInputLayout emailLayout;
+
+    @PasswordValidation(min = 3, errorMessage = R.string.invalid_password)
+    TextInputLayout passwordLayout;
+
+    @ConfirmPasswordValidation(R.string.passwords_not_match)
+    TextInputLayout confirmPasswordLayout;
+
+    @ValidateOnClick
+    Button validateButton;
+    
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_sample);
+        Convalida.init(this);
+    }
+
+    @OnValidationSuccess
+    public void onValidationSuccess() {
+        Toast.makeText("Yay!", Toast.LENGTH_LONG).show();
+    }
+
+    // [...]
+
+}
+```
 
