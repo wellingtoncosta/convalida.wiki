@@ -57,7 +57,7 @@ public class SampleActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_sample);
-        Convalida.init(this);
+        SampleActivityFieldsValidation.init(this);
     }
 
     @OnValidationSuccess
