@@ -20,6 +20,7 @@ Using __Java annotations__, developers can define which the validation rule will
 
 * __Required Fields__
 * __E-mail Fields__
+* __Confirm E-mail Fields__
 * __Min/Max Fields__
 * __Only Number Fields__
 * __Regex Fields__
@@ -36,19 +37,22 @@ Look at that:
 public class SampleActivity extends Activity {
 
     @NotEmptyValidation(R.string.field_required)
-    TextInputLayout nameLayout;
+    EditText nameField;
 
     @OnlyNumberValidation(R.string.only_numbers)
-    TextInputLayout ageLayout;
+    EditText ageField;
 
     @EmailValidation(R.string.invalid_email)
-    TextInputLayout emailLayout;
+    EditText emailField;
+
+    @ConfirmEmailValidation(R.string.emails_not_match)
+    EditText confirmEmailField;
 
     @PasswordValidation(min = 3, errorMessage = R.string.invalid_password)
-    TextInputLayout passwordLayout;
+    EditText passwordField;
 
     @ConfirmPasswordValidation(R.string.passwords_not_match)
-    TextInputLayout confirmPasswordLayout;
+    EditText confirmPasswordField;
 
     @ValidateOnClick
     Button validateButton;
