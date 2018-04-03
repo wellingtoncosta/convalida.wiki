@@ -1,6 +1,6 @@
 __Step 1__ - Enable data binding in your project:
 ```groovy
-dataBinding{
+dataBinding {
   enabled true
 }
 ```
