@@ -1,4 +1,11 @@
-__Step 1__ - Declare the validation rules in XML layout:
+__Step 1__ - Enable data binding in your project:
+```groovy
+dataBinding{
+  enabled true
+}
+```
+
+__Step 2__ - Declare the validation rules in XML layout:
 
 ```xml
 <EditText
@@ -64,7 +71,7 @@ __Step 1__ - Declare the validation rules in XML layout:
   app:confirmPasswordValidationErrorMessage="@{@string/passwords_not_match}" />
 ```
 
-__Step 2__ - Declare the buttons with the validation actions in XML layout:
+__Step 3__ - Declare the buttons with the validation actions in XML layout:
 
 ```xml
 <Button
@@ -80,7 +87,7 @@ __Step 2__ - Declare the buttons with the validation actions in XML layout:
 *Note: The use of the ```app:validationAction="@{@id/clear}"``` is not mandatory.
 
 
-__Step 3__ - Map the methods to handle the validation results:
+__Step 4__ - Map the methods to handle the validation results:
 
 ```java
 @OnValidationSuccess
@@ -96,7 +103,7 @@ public void onValidationError() {
 
 *Note: Only the method annotated with ```@OnValidationSuccess``` is required.*
 
-__Step 4__ - Initialize the generated class:
+__Step 5__ - Initialize the generated class:
 
 *Note: The generate class is localized at the same package that the source class and its name is the same name of the source class with suffix ```FieldsValidation```.*
 
