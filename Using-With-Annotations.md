@@ -35,7 +35,7 @@ Button validateButton;
 @ClearValidationsOnClick
 Button clearValidations;
 ```
-*Note: The use of the ```@ClearValidationsOnClick``` annotation is not mandatory.
+*Note: The use of the ```@ClearValidationsOnClick``` annotation is not mandatory.*
 
 
 __Step 3__ - Map the methods to handle the validation results:
