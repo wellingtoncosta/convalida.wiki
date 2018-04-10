@@ -84,7 +84,7 @@ __Step 3__ - Declare the buttons with the validation actions in XML layout:
   android:text="@string/clearValidations"
   app:validationAction="@{@id/clear}" />
 ```
-*Note: The use of the ```app:validationAction="@{@id/clear}"``` is not mandatory.
+*Note: The use of the ```app:validationAction="@{@id/clear}"``` is not mandatory.*
 
 
 __Step 4__ - Map the methods to handle the validation results:
