@@ -39,6 +39,14 @@ __Step 2__ - Declare the validation rules in XML layout:
   app:patternValidationErrorMessage="@{@string/invalid_phone}" />
 
 <EditText
+  android:id="@+id/cpf_field"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:hint="@string/cpf"
+  android:maxLength="11"
+  app:cpfValidationErrorMessage="@{@string/invalid_cpf}" />
+
+<EditText
   android:id="@+id/email_field"
   android:layout_width="match_parent"
   android:layout_height="wrap_content"
