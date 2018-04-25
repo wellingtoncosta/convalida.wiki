@@ -24,6 +24,9 @@ EditText passwordField;
 
 @ConfirmPasswordValidation(errorMessage = R.string.passwords_not_match)
 EditText confirmPasswordField;
+
+@CpfValidation(errorMessage = R.string.cpf_not_valid)
+EditText cpfField;
 ```
 
 __Step 2__ - Map the buttons with the validation actions:
