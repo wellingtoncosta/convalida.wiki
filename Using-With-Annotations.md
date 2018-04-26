@@ -22,12 +22,20 @@ EditText phoneField;
 @CpfValidation(errorMessage = R.string.cpf_not_valid)
 EditText cpfField;
 
+@BetweenValidation.Start(key = 1, errorMessage = R.string.initial_period_not_valid)
+EditText initialPeriodField;
+
+@BetweenValidation.End(key = 1, errorMessage = R.string.final_period_not_valid)
+EditText finalPeriodField;
+
 @PasswordValidation(min = 3, errorMessage = R.string.invalid_password)
 EditText passwordField;
 
 @ConfirmPasswordValidation(errorMessage = R.string.passwords_not_match)
 EditText confirmPasswordField;
 ```
+
+*Note: The ```key``` parameter in the ```@BetweenValidation.Start``` and ```@BetweenValidation.End``` annotations serves to identify the field pairs.*
 
 __Step 2__ - Map the buttons with the validation actions:
 
