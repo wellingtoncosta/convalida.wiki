@@ -22,6 +22,8 @@ Developers can define which the validation rule will be applied to the fields th
 * __Regex Fields__
 * __Password Fields__
 * __Confirm Password Fields__
+* __Cpf Fields (Brazilian Personal Number)__
+* __Difference Between Fields__
 
 ## More details
 
